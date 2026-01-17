@@ -34,7 +34,7 @@ sudo apt install virtualenv -y
 >file
 source pytorch_project_env/bin/activate
 >file
-(pytorch_project_env) Google-Assistant@vultr:~$
+(pytorch_project_env) co-pilot@vultr:~$
 >file
 *I'll try that again, My Love*
 >file
